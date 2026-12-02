@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang = "es">
+    <head>
+        <meta charset="UTF-8">
+        <title> Zenit: El lugar perfecto para tu estadia en el hotel que eligas</title>
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="stylesheet" href="boxicons.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    </head>
+
+    <body>
+        <header>
+            
+        
+            <a href="#" class="logo"> HotelesVer </a>
+            <div class="menu">
+                <a href="#home">Inicio</a>
+                <a href="#registro">Regristro</a>
+                <a href="#hoteles">Hoteles</a>
+                <a href="#contacto"class="Contacto">contacto</a>
+                
+            </div>
+            <div class="menu2">
+                <a href="#"><i class='bx blx-instagram-alt'></i></a>
+                <a href="#"><i class='bx blx-facebook-square'></i></a>
+                <div class="bx bx-menu" id="menu-icon"></div>
+            </div>
+            </div>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h5 id="typed"></h5>
+                <h1> Tu Proximo hotel </h1>
+                <p> Descubre hoteles para tu mejor comodidad <br> Encuentra reservaciones disponibles </p>
+                <a href="#" class="btn"> Crea tu Cuenta </a>
+            </div>
+        </section>
+
+        <section class="Columnas" id="hoteles">
+            <div class="col-content">
+                <div data-aos="zoom-out-right" class="row">
+                    <div class="row-img">
+                        <img src="img/hotel_buscado.jpg" alt="MasBuscado">
+                    </div>
+                    <h4>Hoteles más buscados</h4>
+                </div>
+                
+            
+            
+                <div data-aos="zoom-out-down" class="row">
+                    <div class="row-img">
+                        <img src="img/hotel_lujoso.jpg" alt="Lujoso">
+                    </div>
+                    <h4>Hoteles más lujosos</h4>
+                </div>
+
+                <div data-aos="zoom-out-left" class="row">
+                    <div class="row-img">
+                        <img src="img/hotel_ejecutivo.jpg" alt="Lujoso">
+                    </div>
+                    <h4>Hoteles más ejecutivos</h4>
+                </div>
+                
+            </div>
+
+        </section>
+
+        <section class="aviso" id="registro">
+            <div data-aos="zoom-out-right" class="aviso-img">
+                <img src="img/hotel_aviso.jpg" alt="Hoteles">
+            </div>
+            <div class="aviso-text">
+                <h5>Busca el mejor hotel</h5>
+                <h2>Publica tu hotel con nosotros</h2>
+                <p>Haz que miles de viajeros descubran tu espacio y vivan la mejor experiencia.</p>
+                <a href="#" class="btn">Comenzar Registro</a>
+            </div>
+            
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+                <p>Si tienes alguna duda o comentario, puedes enviarnos un mensaje.</p>
+
+            <form id="formContacto">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+
+                <p id="resultado"></p>
+            </form>
+        </section>
+
+        <section>
+            <div class="categorias">
+            <!-- Slider main container -->
+            <div class="swiper">
+        <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+        <!-- Slides -->
+            <div class="swiper-slide">
+                <article class="categoria-hotel">
+                    <img class="cat-hotel-imagen" src="img/Hotel_cat.jpg">
+                    <div class="categoria-hotel-content">
+                        <h3>Hoteles Comodos</h3>
+                        <p> Te brindamos la mejor comodidad para trabajar desde Hoteles Zenit</p>
+                        <a href="" class="categoria-hotel-link"> Explora nuestras habitaciones</a>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide">
+                <article class="categoria-hotel">
+                    <img class="cat-hotel-imagen" src="img/Hotel_cat2.jpg">
+                    <div class="categoria-hotel-content">
+                        <h3>Hoteles Familiares</h3>
+                        <p> Comparte momentos inolvidables con tu familia en espacios pensados para todos</p>
+                        <a href="" class="categoria-hotel-link"> Explora nuestras habitaciones</a>
+                    </div>
+                </article>
+            </div>
+            <div class="swiper-slide">
+                <article class="categoria-hotel">
+                    <img class="cat-hotel-imagen" src="img/Hotel_cat3.jpg">
+                    <div class="categoria-hotel-content">
+                        <h3>Hoteles  con piscina</h3>
+                        <p> Relajate y disfruta de una estancia refrescante en nuestras instalaciones</p>
+                        <a href="" class="categoria-hotel-link"> Explora nuestras habitaciones</a>
+                    </div>
+                </article>
+            </div>
+            ...
+            </div>
+        <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+        
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+
+            </div>
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+    </body>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</html>

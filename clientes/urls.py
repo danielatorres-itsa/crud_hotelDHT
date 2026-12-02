@@ -2,6 +2,7 @@ from django.urls import path
 from clientes import views
 from django.contrib.auth import views as auth_views
 
+
 urlpatterns = [
     path('', views.cliente_list, name='cliente_list'),
     path('new/', views.create_cliente, name='create_cliente'),
