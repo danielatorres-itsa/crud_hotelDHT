@@ -4,8 +4,8 @@
         <meta charset="UTF-8">
         <title> Zenit: El lugar perfecto para tu estadia en el hotel que eligas</title>
         {% load static%}
-        <link rel="stylesheet" href="% static 'estilos.css' %">
-        <link rel="stylesheet" href="% static 'boxicons.min.css' %">
+        <link rel="stylesheet" href="% static 'clientes/estilos.css' %">
+        <link rel="stylesheet" href="% static 'clientes/boxicons.min.css' %">
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
 />
@@ -44,7 +44,7 @@
             <div class="col-content">
                 <div data-aos="zoom-out-right" class="row">
                     <div class="row-img">
-                        <img src="img/hotel_buscado.jpg" alt="MasBuscado">
+                        <img src="{% static 'clientes/img/hotel_buscado.jpg' %}" alt="MasBuscado">
                     </div>
                     <h4>Hoteles más buscados</h4>
                 </div>
@@ -53,14 +53,14 @@
             
                 <div data-aos="zoom-out-down" class="row">
                     <div class="row-img">
-                        <img src="img/hotel_lujoso.jpg" alt="Lujoso">
+                        <img src="{% static 'clientes/img/hotel_lujoso.jpg' %}" alt="Lujoso">
                     </div>
                     <h4>Hoteles más lujosos</h4>
                 </div>
 
                 <div data-aos="zoom-out-left" class="row">
                     <div class="row-img">
-                        <img src="img/hotel_ejecutivo.jpg" alt="Lujoso">
+                        <img src="{% static 'clientes/img/hotel_ejecutivo.jpg' %}" alt="Lujoso">
                     </div>
                     <h4>Hoteles más ejecutivos</h4>
                 </div>
@@ -71,7 +71,7 @@
 
         <section class="aviso" id="registro">
             <div data-aos="zoom-out-right" class="aviso-img">
-                <img src="img/hotel_aviso.jpg" alt="Hoteles">
+                <img src="{% static 'clientes/img/hotel_aviso.jpg' %}" alt="Hoteles">
             </div>
             <div class="aviso-text">
                 <h5>Busca el mejor hotel</h5>
@@ -117,7 +117,7 @@
         <!-- Slides -->
             <div class="swiper-slide">
                 <article class="categoria-hotel">
-                    <img class="cat-hotel-imagen" src="img/Hotel_cat.jpg">
+                    <img class="cat-hotel-imagen" src="{ % static 'clientes/img/Hotel_cat.jpg' % }">
                     <div class="categoria-hotel-content">
                         <h3>Hoteles Comodos</h3>
                         <p> Te brindamos la mejor comodidad para trabajar desde Hoteles Zenit</p>
@@ -127,7 +127,7 @@
             </div>
             <div class="swiper-slide">
                 <article class="categoria-hotel">
-                    <img class="cat-hotel-imagen" src="img/Hotel_cat2.jpg">
+                    <img class="cat-hotel-imagen" src="{% static 'clientes/img/Hotel_cat2.jpg' %}">
                     <div class="categoria-hotel-content">
                         <h3>Hoteles Familiares</h3>
                         <p> Comparte momentos inolvidables con tu familia en espacios pensados para todos</p>
@@ -137,7 +137,7 @@
             </div>
             <div class="swiper-slide">
                 <article class="categoria-hotel">
-                    <img class="cat-hotel-imagen" src="img/Hotel_cat3.jpg">
+                    <img class="cat-hotel-imagen" src="{%static 'clientes/img/Hotel_cat3.jpg' % }">
                     <div class="categoria-hotel-content">
                         <h3>Hoteles  con piscina</h3>
                         <p> Relajate y disfruta de una estancia refrescante en nuestras instalaciones</p>
