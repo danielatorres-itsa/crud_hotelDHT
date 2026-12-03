@@ -24,8 +24,8 @@
                 
             </div>
             <div class="menu2">
-                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
-                <a href="#"><i class='bx bxl-facebook-square'></i></a>
+                <a href="#"><i class='bx blx-instagram-alt'></i></a>
+                <a href="#"><i class='bx blx-facebook-square'></i></a>
                 <div class="bx bx-menu" id="menu-icon"></div>
             </div>
             </div>
@@ -111,13 +111,13 @@
         <section>
             <div class="categorias">
             <!-- Slider main container -->
-            <class="swiper">
+            <div class="swiper">
         <!-- Additional required wrapper -->
             <div class="swiper-wrapper">
         <!-- Slides -->
             <div class="swiper-slide">
                 <article class="categoria-hotel">
-                    <img class="cat-hotel-imagen" src="{% static 'clientes/img/Hotel_cat.jpg' %}">
+                    <img class="cat-hotel-imagen" src="{ % static 'clientes/img/Hotel_cat.jpg' % }">
                     <div class="categoria-hotel-content">
                         <h3>Hoteles Comodos</h3>
                         <p> Te brindamos la mejor comodidad para trabajar desde Hoteles Zenit</p>
@@ -149,14 +149,16 @@
             </div>
         <!-- If we need pagination -->
             <div class="swiper-pagination"></div>
-        <!-- If we need scrollbar -->
+
+        
+
+            <!-- If we need scrollbar -->
             <div class="swiper-scrollbar"></div>
 
-        </div>
+            </div>
             <!-- If we need navigation buttons -->
             <div class="swiper-button-prev"></div>
             <div class="swiper-button-next"></div>
-            
             </div>
         </section>
 
