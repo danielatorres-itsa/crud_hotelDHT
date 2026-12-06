@@ -3,10 +3,10 @@ window.addEventListener('scroll',function(){
     header.classList.toggle('sticky', window.scrollY > 60);
 });
 const imagenes = [
-    "{% static 'clientes/img/hotel1.jpg' %}",
-    "{% static 'clientes/img/hotel2.jpg' %}",
-    "{% static 'clientes/img/imagen_hotel.jpg' %}",
-    "{% static 'clientes/img/hotel3.jpg' %}"
+    'img/hotel1.jpg',
+    'img/hotel2.jpg',
+    'img/imagen_hotel.jpg',
+    'img/hotel3.jpg'
 ]
 
 const heroSection = document.querySelector('.hero');
@@ -21,7 +21,7 @@ function cambiarImagen() {
     ), url(${imagenes[indiceImagen]})`;
     indiceImagen = (indiceImagen + 1) % imagenes.length;
 }
-cambiarImagen();
+
 setInterval(cambiarImagen, intervalo);
 
 //muestra el menu en pantallas pequeñas
