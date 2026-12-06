@@ -21,7 +21,7 @@ function cambiarImagen() {
     ), url(${imagenes[indiceImagen]})`;
     indiceImagen = (indiceImagen + 1) % imagenes.length;
 }
-cambiarImagen()
+cambiarImagen();
 setInterval(cambiarImagen, intervalo);
 
 //muestra el menu en pantallas pequeñas
