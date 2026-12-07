@@ -3,10 +3,10 @@ window.addEventListener('scroll',function(){
     header.classList.toggle('sticky', window.scrollY > 60);
 });
 const imagenes = [
-    STATIC_URL + 'clientes/img/hotel1.jpg',
-    STATIC_URL + 'clientes/img/hotel2.jpg',
-    STATIC_URL + 'clientes/img/imagen_hotel.jpg',
-    STATIC_URL + 'clientes/img/hotel3.jpg'
+    STATIC_URL + 'img/hotel1.jpg',
+    STATIC_URL + 'img/hotel2.jpg',
+    STATIC_URL + 'img/imagen_hotel.jpg',
+    STATIC_URL + 'img/hotel3.jpg'
 ]
 
 const heroSection = document.querySelector('.hero');
